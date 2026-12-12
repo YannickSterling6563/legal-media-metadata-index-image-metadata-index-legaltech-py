@@ -1,0 +1,19 @@
+# legal-media-metadata-index-image-metadata-index-legaltech-py
+
+> A typed Python matter-intake example that indexes legal media by real image metadata.
+
+## What this repository proves
+
+User outcome: Shows a typed metadata-based indexing decision with signed document delivery.
+Use case: legal media intake
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url = "https://api.infrai.cc/v1"`
+
+Infrai capabilities used: image.upload, image.metadata, storage.bucket.create, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_legal_media_index.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
